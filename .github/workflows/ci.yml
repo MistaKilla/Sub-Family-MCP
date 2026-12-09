@@ -28,7 +28,7 @@ jobs:
       # astral-sh/setup-uv does not publish a floating v10 major tag, so pin the
       # exact verified release; Dependabot keeps it current.
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: ${{ matrix.python-version }}
           enable-cache: true

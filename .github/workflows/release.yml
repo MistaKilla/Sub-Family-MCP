@@ -80,7 +80,7 @@ jobs:
 
       # No floating v10 major tag exists upstream; pin the exact release.
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
 
